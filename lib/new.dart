@@ -12,7 +12,7 @@ class NewPage extends StatelessWidget {
         title: Text("New Page"),
       ),
       body: Center(
-        child: Text("This isss a demo page!"),
+        child: Text("This is a demo page!"),
       ),
     );
   }
